@@ -1,0 +1,14 @@
+name: skywarsms
+version: '1.1'
+main: org.vahangev.skywarsms.SkyWarsMS
+api-version: '1.21'
+authors: [ VahanGev ]
+description: Sky Wars for Minecraft Server
+
+commands:
+  sw:
+    description: SkyWars Manager
+  getswgames:
+    description: Get all the SkyWars games
+  l:
+    description: Leave a game
